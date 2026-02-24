@@ -1,0 +1,25 @@
+# --- Security (NEVER UPLOAD THESE) ---
+.env
+
+# --- Python Junk ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- MLOps & Local Data (Too heavy for Git) ---
+mlruns/
+mlflow.db
+qdrant_data/
+*.html
+*.png
+*.log
+
+# --- Database & Temp ---
+*.sqlite
+.DS_Store
