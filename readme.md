@@ -101,10 +101,14 @@ We used industry-standard tools to automate the entire data lifecycle:
 
 ---
 ## live
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
+<img width="1911" height="853" alt="image" src="https://github.com/user-attachments/assets/e2e69360-4958-4bca-86ec-af68d3815902" />
+<img width="1919" height="901" alt="image" src="https://github.com/user-attachments/assets/986b4f2d-1713-45ea-a2c8-9205d3163553" />
+<img width="1916" height="862" alt="image" src="https://github.com/user-attachments/assets/f4449eb3-8525-49a2-b11b-dc8e1b253c16" />
+<img width="803" height="782" alt="image" src="https://github.com/user-attachments/assets/9f96f2e9-dcb0-4f39-94ff-7a6faa42c3a2" />
+
+
+
+
 ## 👨‍💻 Developed By
 **Daniel Denision**
 *Engineering Intelligent Systems that don't just guess—they verify.*
